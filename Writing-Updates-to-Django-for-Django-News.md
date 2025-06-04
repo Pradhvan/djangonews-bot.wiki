@@ -1,4 +1,4 @@
-"Updates to Django" section in the [Django News](https://django-news.com/) has a small overview of what's happened in the past week of contributions to Django core (incl. interesting discussions).
+"Updates to Django" is a section in the [Django News](https://django-news.com/) that has a small overview of what's happened in the past week of contributions to Django core (incl. interesting discussions).
 
 
 ### Timeline: 

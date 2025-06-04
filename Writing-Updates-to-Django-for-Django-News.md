@@ -3,7 +3,7 @@
 
 ### Timeline: 
 
-- Each week this needs to be done by Wednesday (first half), and posted in `django-news`. 
+- Each week this needs to be done by Wednesday (first half), and posted in `django-news` forum channel. 
 - This gives enough time to everyone to get the post reviewed, since most of us are on a different timezone. 
 - The hard deadline for Sarah to put the content on Newsletter is Thursday 12:00 UTC for it to be published on Friday.
 

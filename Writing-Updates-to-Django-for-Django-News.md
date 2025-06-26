@@ -5,7 +5,7 @@
 
 - Each week this needs to be done by Wednesday (first half), and posted in `django-news` forum channel. 
 - This gives enough time to everyone to get the post reviewed, since most of us are on a different timezone. 
-- The hard deadline for Sarah to put the content on Newsletter is Thursday 12:00 UTC for it to be published on Friday.
+- The hard deadline for a volunteer to put the content on Newsletter is Thursday 12:00 UTC for it to be published on Friday.
 
 
 ### Format:
@@ -16,7 +16,8 @@
 ### How to submit:
 
 - Write the section in markdown. 
-- Share the draft in the content-feedback channel on discord.
+- Share the draft in the `django-news` channel on discord, create a thread with the Updates to Django #IssueNumber.
+- Currently Raffaella and Pradhvan have access to the platform for queuing up the issue, if both of them are not available you can ping Sarah Boyce to get the issue queue up for the newsletter.
 
 ### Tips on choosing which PR to focus on
 

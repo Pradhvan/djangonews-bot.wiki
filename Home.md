@@ -1,7 +1,7 @@
 # 📰 Django News Bot Wiki
 
 
-Welcome! wiki is meant as guide to help you:
+Welcome! This wiki is meant as guide to help you:
 - Write and submit weekly PR summaries
 - Use the bot commands effectively
 - Manage the bot in production

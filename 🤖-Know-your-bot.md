@@ -7,7 +7,7 @@ Command | Description
 [!volunteer](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-volunteering) | View available dates and sign up
 [!unvolunteer](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-volunteering) | Cancel your assigned date
 [!report](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-reporting-commands) | Post formatted summary in the channel
-[!report md](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-reporting-commands) | Generate Markdown version of the summary with attribution
+[!report md](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-reporting-commands) | Generate Markdown version for the newsletter
 [!help](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-help) | List all available commands
 
 

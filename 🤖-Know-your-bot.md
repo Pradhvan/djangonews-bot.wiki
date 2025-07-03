@@ -59,5 +59,5 @@ The bot automatically sends reminders for your assigned volunteer dates in the p
 ### ✨ Tips & Tricks
 
 * Bot only reply with command starting with `!` and gives no response on anything else. 
-* Get Auto-Attribution: Fill out your Volunteer Name and Social Handle in !profile to be automatically credited in the !report md output.
+* Get Auto-Attribution: Fill out your Volunteer Name and Social Handle in `!profile` to be automatically credited in the `!report md` output.
 * Correct Time: Always ensure both your Reminder Time and Timezone are correct to receive reminders at the right time.

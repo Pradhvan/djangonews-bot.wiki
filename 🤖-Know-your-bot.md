@@ -52,7 +52,7 @@ _Can only triggered by authorized user._
 Action: Gives you a list of commands that the bot recognizes.
 
 
-### 🤖 Automated Reminders
+### 🔁 Automated Reminders
 
 The bot automatically sends reminders for your assigned volunteer dates in the placeholder that the bot creates. Please make sure your profile's Reminder Time and Timezone are set correctly to not get reminders on off hours, the default timezone is UTC.
 

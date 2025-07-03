@@ -3,13 +3,12 @@ Quick reference guide for all bot commands and how to use them
 
 Command | Description
 -- | --
-!profile | Set your name, handle, reminder time, and timezone
-!volunteer | View available dates and sign up
-!unvolunteer | Cancel your assigned date
-!report | Post formatted summary in the channel
-!report md | Generate Markdown version of the summary with attribution
-!createplaceholder | Create weekly summary placeholder (admins only)
-!help | List all available commands
+[!profile](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-profile) | Set your name, handle, reminder time, and timezone
+[!volunteer](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-volunteering) | View available dates and sign up
+[!unvolunteer](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-volunteering) | Cancel your assigned date
+[!report](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-reporting-commands) | Post formatted summary in the channel
+[!report md](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-reporting-commands) | Generate Markdown version of the summary with attribution
+[!help](https://github.com/Pradhvan/djangonews-bot/wiki/%F0%9F%A4%96-Know-your-bot#-help) | List all available commands
 
 
 

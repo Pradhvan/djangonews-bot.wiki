@@ -2,9 +2,9 @@
 
 
 Welcome! This wiki is meant as guide to help you:
-- Write and submit weekly PR summaries
-- Use the bot commands effectively
-- Manage the bot in production
+- Write and submit content for _"Updates to Django"_ is a section in the [Django News](https://django-news.com/).
+- Use the bot commands effectively to automate some of the tasks like getting starter template and links to weekly merged PRs.
+- Manage the bot in production.
 
 
 ## 📂 Sections

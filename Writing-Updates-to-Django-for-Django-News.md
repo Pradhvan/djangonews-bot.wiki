@@ -1,5 +1,10 @@
 "Updates to Django" is a section in the [Django News](https://django-news.com/) that has a small overview of what's happened in the past week of contributions to Django core (incl. interesting discussions).
 
+### Formatting:
+`Updates to Django` is written using markdown. 
+Check the [markdown cheatsheet](https://www.markdownguide.org/cheat-sheet/).
+
+Wrap your markdown with triple backticks (\```), this way it won't render and will stay visible as raw markdown.
 
 ### Timeline: 
 

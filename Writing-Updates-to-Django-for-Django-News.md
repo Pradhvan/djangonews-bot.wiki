@@ -4,7 +4,6 @@
 `Updates to Django` is written using markdown. 
 Check the [markdown cheatsheet](https://www.markdownguide.org/cheat-sheet/).
 
-Wrap your markdown with triple backticks (\```), this way it won't render and will stay visible as raw markdown.
 
 ### Timeline: 
 
